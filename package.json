@@ -1,0 +1,24 @@
+{
+  "name": "coldemail-india-startups",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mapped-inspired cold-emailing tool for Indian startups built with MERN, TypeScript, Next.js, and Socket.IO",
+  "scripts": {
+    "dev": "concurrently -n \"API,WEB\" -c \"cyan,magenta\" \"npm run dev --workspace=backend\" \"npm run dev --workspace=frontend\"",
+    "dev:backend": "npm run dev --workspace=backend",
+    "dev:frontend": "npm run dev --workspace=frontend",
+    "build": "npm run build --workspace=backend && npm run build --workspace=frontend",
+    "typecheck": "npm run typecheck --workspace=backend && npm run typecheck --workspace=frontend"
+  },
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "dependencies": {
+    "framer-motion": "^15.0.1",
+    "lenis": "^1.3.30"
+  }
+}

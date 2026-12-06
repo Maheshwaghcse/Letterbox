@@ -10,6 +10,8 @@ services:
     envVars:
       - key: NODE_ENV
         value: production
+      - key: MONGOMS_DISABLE_POSTINSTALL
+        value: "1"
       - key: CLIENT_ORIGIN
         sync: false
       - key: ALLOW_VERCEL_PREVIEWS
